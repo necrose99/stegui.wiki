@@ -81,27 +81,27 @@ Feel free to write, if you have any questions or comments, to:
 		<li><a href="steghide.html#tecniche">Techniques employed</a></li>
 	</ul>
 	</li>
-	<li><a href="frontend.html">SteGUI</a>
+	<li><a href="frontend">SteGUI</a>
 	<ul>
-		<li><a href="frontend.html#lib">The libraries used</a></li>
-		<li><a href="frontend.html#gui">Interfacing with Steghide</a>
+		<li><a href="frontend#lib">The libraries used</a></li>
+		<li><a href="frontend#gui">Interfacing with Steghide</a>
 		<ul>
-			<li><a href="frontend.html#embed">Embed</a></li>
-			<li><a href="frontend.html#extract">Extract</a></li>
-			<li><a href="frontend.html#info">Information on files</a></li>
+			<li><a href="frontend#embed">Embed</a></li>
+			<li><a href="frontend#extract">Extract</a></li>
+			<li><a href="frontend#info">Information on files</a></li>
 		</ul>
 		</li>
 	</ul>
 	</li>
-	<li><a href="download.html">Download</a>
+	<li><a href="https://github.com/necrose99/stegui/wiki/download">Download</a>
 	<ul>
-		<li><a href="download.html#req">System requirements</a></li>
-		<li><a href="download.html#pkg">Downloadable packages</a></li>
-		<li><a href="download.html#link">Links</a>
+		<li><a href="download#req">System requirements</a></li>
+		<li><a href="download#pkg">Downloadable packages</a></li>
+		<li><a href="download#link">Links</a>
 		<ul>
-			<li><a href="download.html#guilib">Libraries used by SteGUI</a></li>
-			<li><a href="download.html#libsteg">Libraries used by Steghide</a></li>
-			<li><a href="download.html#steg">Steganography</a></li>
+			<li><a href="download#guilib">Libraries used by SteGUI</a></li>
+			<li><a href="download#libsteg">Libraries used by Steghide</a></li>
+			<li><a href="download#steg">Steganography</a></li>
 		</ul>
 		</li>
 	</ul>

@@ -1,9 +1,4 @@
-<?xml version="1.0" encoding="ISO-8859-1"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd" >
-  
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-  <head>
-    <meta name="keywords" content="steganography, Steghide, digital images, digital audio, BMP, Bitmap, JPG, Jpeg, AU, WAV, Wave, text editor, encryption" />
+<meta name="keywords" content="steganography, Steghide, digital images, digital audio, BMP, Bitmap, JPG, Jpeg, AU, WAV, Wave, text editor, encryption" />
     <meta name="description" content="SteGUI homepage" />
     <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
     <link type="text/css" rel="stylesheet" title="SteGUI style" href="styles/style.css" />

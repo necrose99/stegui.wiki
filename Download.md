@@ -46,7 +46,8 @@ version of SteGUI is version 0.0.1.
 <p>
 Alternatively, you can access the public CVS repository with the commands:
 </p>
-
+<div><code>https://github.com/necrose99/stegui
+</code></div>
 <div><code>
 cvs -d:pserver:anonymous@stegui.cvs.sourceforge.net:/cvsroot/stegui login
 </code></div>

@@ -76,14 +76,14 @@ clicking on any of the open files tabs:
 </p>
 
 <div>
-<img class="shot" src="images/window.png" alt="Main window with some open files" />
+<img class="shot" src="http://stegui.sourceforge.net/images/window.png" alt="Main window with some open files" />
 <p class="caption">
 Main window with some open files
 </p>
 </div>
 
 <div>
-<img class="shot" src="images/player.png" alt="Minimal player for playing audio files" />
+<img class="shot" src="http://stegui.sourceforge.net/images/player.png" alt="Minimal player for playing audio files" />
 <p class="caption">
 Minimal player for playing audio files
 </p>
@@ -100,7 +100,7 @@ system-dependent heuristics:
 </p>
 
 <div>
-<img class="shot" src="images/openfile.png" alt="Dialog window for file opening with embedded preview" />
+<img class="shot" src="http://stegui.sourceforge.net/images/openfile.png" alt="Dialog window for file opening with embedded preview" />
 <p class="caption">
 Dialog window for file opening with embedded preview
 </p>
@@ -122,7 +122,7 @@ will show the window below:
 </p>
 
 <div>
-<img class="shot" src="images/embed.png" alt="Dialog window for the Embed operation" />
+<img class="shot" src="http://stegui.sourceforge.net/images/embed.png" alt="Dialog window for the Embed operation" />
 <p class="caption">
 Dialog window for the Embed operation
 </p>
@@ -161,7 +161,7 @@ that lets you set the parameters for data extraction:
 </p>
 
 <div>
-<img class="shot" src="images/extract.png" alt="Dialog window for the Extract operation" />
+<img class="shot" src="http://stegui.sourceforge.net/images/extract.png" alt="Dialog window for the Extract operation" />
 <p class="caption">
 Dialog window for the Extract operation
 </p>
@@ -186,7 +186,7 @@ in the main window:
 </p>
 
 <div>
-<img class="shot" src="images/info.png" alt="Output window for the Info operation" />
+<img class="shot" src="http://stegui.sourceforge.net/images/info.png" alt="Output window for the Info operation" />
 <p class="caption">
 Output window for the Info operation
 </p>
@@ -214,14 +214,14 @@ the <em>Plastic</em> theme for comparison:
 </p>
 
 <div>
-<img class="shot" src="images/plastic.png" alt="An example of the Plastic theme" />
+<img class="shot" src="http://stegui.sourceforge.net/images/plastic.png" alt="An example of the Plastic theme" />
 <p class="caption">
 An example of the Plastic theme
 </p>
 </div>
 
 <p class="footer">
-<a href="download.html">Next</a> - <a href="steghide.html">Previous</a> - <a href="index.html">Home</a>
+<a href="download">Next</a> - <a href="steghide">Previous</a> - <a href="Home">Home</a>
 </p>
 
 <div>
